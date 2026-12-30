@@ -1,0 +1,46 @@
+{
+  "name": "@layersplit/psd-layer-extractor",
+  "version": "1.0.0",
+  "description": "Zero-native-dependency Node.js CLI and library to inspect PSD layer trees and extract transparent PNG layers with a layers.json manifest.",
+  "type": "module",
+  "license": "MIT",
+  "homepage": "https://layersplit.com/psd-layer-extractor",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/layersplit/psd-layer-extractor.git"
+  },
+  "keywords": [
+    "psd",
+    "photoshop",
+    "psd-layer-extractor",
+    "psd-to-png",
+    "layers",
+    "ag-psd",
+    "cli",
+    "image-layers"
+  ],
+  "bin": {
+    "psd-layer-extractor": "./bin/cli.mjs"
+  },
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "import": "./src/index.mjs"
+    }
+  },
+  "files": [
+    "bin/",
+    "src/",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.mjs"
+  },
+  "dependencies": {
+    "ag-psd": "^34.1.0"
+  }
+}
